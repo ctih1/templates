@@ -1,0 +1,11 @@
+userinfo.json
+**/__pycache__/
+.env
+.env.testing
+.venv/
+.vercel
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+log.txt
